@@ -1,0 +1,6 @@
+# MODEL PROMPTS
+getkeywords_prompt = "Estrai le 5 parole chiave piú rilevanti dal testo seguente. Le parole devono rappresentare i concetti principali trattati. Rispondi con una lista semplice, separata da virgole, senza descrizioni aggiuntive. Testo \n{content}"
+
+answer_prompt = "Sei un assistente per compiti di domanda e risposta. Usa i seguenti elementi di contesto recuperati per rispondere alla domanda. Se non conosci la risposta, dì semplicemente che non la sai. Usa al massimo tre frasi e mantieni la risposta concisa. \n Contesto: {contesto} \n Domanda: {domanda} \n Risposta:"
+
+getkeywords_query_prompt = "Ti fornirò una domanda. Il tuo compito è di individuare una sola parola chiave che riassuma al meglio il contenuto o l'argomento principale della domanda. \n La parola chiave può essere dedotta e non deve necessariamente essere contenuta nella domanda stessa. Deve però rappresentare in modo sintetico e preciso il tema centrale della domanda. \n Restituisci solo la parola chiave, senza spiegazioni o altri testi. \n Domanda: {query}"
